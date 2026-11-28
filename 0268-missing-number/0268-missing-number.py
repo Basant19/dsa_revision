@@ -1,6 +1,8 @@
 class Solution:
     def missingNumber(self, nums: list[int]) -> int:
-        k=len (nums)+1
-        for lost_numbers in range  (0,k) :
-            if lost_numbers not in nums:
-                return lost_numbers
+        n=len (nums)
+        #using sum of n natural numbers 
+        expected_sum= n*(n+1)//2
+        actual_sum = sum (nums)
+        return expected_sum - actual_sum 
+ 
