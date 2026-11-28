@@ -7,10 +7,12 @@ revising dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Basant19/dsa_revision/tree/main/0009-palindrome-number/) | Easy |
+| [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Basant19/dsa_revision/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Basant19/dsa_revision/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -19,4 +21,20 @@ revising dsa
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0283-move-zeroes/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
