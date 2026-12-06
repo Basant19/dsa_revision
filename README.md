@@ -12,6 +12,7 @@ revising dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
 | [0169-majority-element](https://github.com/Basant19/dsa_revision/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0283-move-zeroes/) | Easy |
@@ -57,5 +58,10 @@ revising dsa
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Basant19/dsa_revision/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
