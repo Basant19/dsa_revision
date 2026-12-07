@@ -7,11 +7,13 @@ revising dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Basant19/dsa_revision/tree/main/0009-palindrome-number/) | Easy |
+| [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
 | [0169-majority-element](https://github.com/Basant19/dsa_revision/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
@@ -63,5 +65,6 @@ revising dsa
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
