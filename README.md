@@ -15,6 +15,7 @@ revising dsa
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0118-pascals-triangle](https://github.com/Basant19/dsa_revision/tree/main/0118-pascals-triangle/) | Easy |
 | [0169-majority-element](https://github.com/Basant19/dsa_revision/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
@@ -31,6 +32,7 @@ revising dsa
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/Basant19/dsa_revision/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
@@ -68,6 +70,7 @@ revising dsa
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0073-set-matrix-zeroes/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
