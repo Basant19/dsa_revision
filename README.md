@@ -14,6 +14,7 @@ revising dsa
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
+| [0053-maximum-subarray](https://github.com/Basant19/dsa_revision/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0118-pascals-triangle](https://github.com/Basant19/dsa_revision/tree/main/0118-pascals-triangle/) | Easy |
@@ -51,6 +52,7 @@ revising dsa
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Basant19/dsa_revision/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/Basant19/dsa_revision/tree/main/0169-majority-element/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -74,5 +76,6 @@ revising dsa
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Basant19/dsa_revision/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/Basant19/dsa_revision/tree/main/0118-pascals-triangle/) | Easy |
 <!---LeetCode Topics End-->
