@@ -13,6 +13,7 @@ revising dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/Basant19/dsa_revision/tree/main/0031-next-permutation/) | Medium |
 | [0048-rotate-image](https://github.com/Basant19/dsa_revision/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/Basant19/dsa_revision/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Basant19/dsa_revision/tree/main/0054-spiral-matrix/) | Medium |
@@ -28,6 +29,7 @@ revising dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/Basant19/dsa_revision/tree/main/0031-next-permutation/) | Medium |
 | [0283-move-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0283-move-zeroes/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Basant19/dsa_revision/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Hash Table
