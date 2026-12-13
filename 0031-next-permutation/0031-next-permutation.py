@@ -20,5 +20,5 @@ class Solution:
             if nums [i]>nums[ind]:
                 nums[i],nums[ind]=nums[ind],nums[i]
                 break
-        
+        #reverse the right remaing half to place in sorted order 
         nums[ind+1:]=reversed (nums[ind+1:])
