@@ -1,0 +1,29 @@
+nums = [100, 4, 200, 1, 3, 2]
+
+if not nums:
+    print(0)
+    
+
+nums.sort()
+
+longest = 1
+current_streak = 1
+
+for i in range(1, len(nums)):
+
+    # Skip duplicate elements
+    if nums[i] == nums[i-1]:
+        continue
+
+    ''' 
+    consecutive element found so increase strike.
+    #here to check consecutive element previous index element value    increased with +1 to match the current index element value
+    '''
+    if nums[i] == nums[i-1] + 1:
+        current_streak += 1
+
+    else:
+        longest = max(longest, current_streak)
+        current_streak = 1
+
+print(max(longest, current_streak))
