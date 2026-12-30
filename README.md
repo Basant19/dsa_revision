@@ -25,6 +25,7 @@ revising dsa
 | [0118-pascals-triangle](https://github.com/Basant19/dsa_revision/tree/main/0118-pascals-triangle/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/Basant19/dsa_revision/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0162-find-peak-element](https://github.com/Basant19/dsa_revision/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/Basant19/dsa_revision/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Basant19/dsa_revision/tree/main/0283-move-zeroes/) | Easy |
@@ -56,6 +57,7 @@ revising dsa
 | [0035-search-insert-position](https://github.com/Basant19/dsa_revision/tree/main/0035-search-insert-position/) | Easy |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Basant19/dsa_revision/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Basant19/dsa_revision/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0162-find-peak-element](https://github.com/Basant19/dsa_revision/tree/main/0162-find-peak-element/) | Medium |
 | [0268-missing-number](https://github.com/Basant19/dsa_revision/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/Basant19/dsa_revision/tree/main/0704-binary-search/) | Easy |
 ## Bit Manipulation
